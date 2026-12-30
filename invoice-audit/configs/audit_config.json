@@ -1,0 +1,7 @@
+{
+  "snapshot_date": "2026-12-22",
+  "tax_rate_min": 0,
+  "tax_rate_max": 1,
+  "money_tolerance": "0.01",
+  "missing_markers": ["", "N/A"]
+}
